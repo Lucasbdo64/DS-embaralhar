@@ -1,0 +1,63 @@
+variaveis para armazenar a index do bloco clicado e do bloco vazio, variavel da grid, variavel pro valor do botao para atual
+
+public static int grid = 4;
+
+]List<int> lista = new List<>;
+List<int> ordem = new List<>;
+
+int nums = (grid*grid)
+
+int i = 0
+
+if (lista.lenght < nums) {
+
+lista.add(int);
+i++;
+}
+
+if (ordem.lenght <= lista.lenght) {
+
+}
+
+int vazio, clicado, atual;
+
+atual = clicado;
+
+ver se o bloco vazio esta entre essas condições:
+
+if (
+vazio == clicado++ or
+vazio == clicado-- or
+vazio == clicado+grid or
+vazio == clicado-grid
+) {
+
+   objectbyname(("b"+vazio).toString()).text = atual
+   objectbyname(("b"+clicado).toString()).text = ""
+
+}
+
+ver se o jogador ganhou:
+
+if ordem == lista
+
+---------------------------------------------------------------
+
+0  1  2  3
+
+4  5  6  7
+
+8  9  10 11
+
+12 13 14 15
+ 
+
+0  1  2  3  4
+
+5  6  7  8  9
+
+10 11 12 13 14
+
+15 16 17 18 19
+
+20 21 22 23 24
